@@ -1,11 +1,12 @@
 # YaraTechTest
 
-A practice Android app in Java about menus, fragments and passing data between screens. The code is the same as in [FirstApp](https://github.com/amirezafahimi/FirstApp).
+A practice Android app in Java about menus, fragments and passing data between screens. The code is almost the same as in [FirstApp](https://github.com/amirezafahimi/FirstApp).
 
 ## What it does
 
 - Side menu (navigation drawer) with "About us" and "Contact us" pages
-- Bottom navigation with a category page and a registration page
+- Bottom navigation that opens a registration page and a name form
+- Name form built from three fragments (first name, family name, submit button) that pass their values to one activity
 - Registration form that sends the user name, password and email to a second screen, which shows them
 - Right-to-left layout
 
@@ -19,9 +20,11 @@ All paths are under `app/src/main/java/com/example/amirreza/menus/`.
 |---|---|
 | `MainActivity.java` | Both menus and switching between fragments |
 | `RegisterFragment.java` | The registration form |
+| `FormActivity.java` | The name form; shows the full name in a short message |
+| `NameFragment.java`, `FamilyFragment.java`, `SubmitFragment.java` | The three parts of the name form |
 | `InfoActivity.java` | Shows the submitted data |
 | `User.java` | The data model, passed between screens with Parceler |
-| `AboutFragment.java`, `ContactFragment.java`, `CategoryFragment.java` | Simple pages |
+| `AboutFragment.java`, `ContactFragment.java`, `CategoryFragment.java` | Simple pages (the category page is not opened from the menu now) |
 
 Libraries: Glide (loads the logo from the web), Parceler, Android Support Library.
 
